@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Dish photo placeholder">
+  <rect width="1200" height="900" fill="#FFF7ED"/>
+  <rect x="80" y="80" width="1040" height="740" rx="16" fill="#FFFFFF" stroke="#EADCCD"/>
+  <circle cx="600" cy="420" r="150" fill="none" stroke="#EADCCD" stroke-width="8"/>
+  <circle cx="600" cy="420" r="88" fill="none" stroke="#EB7845" stroke-width="3" opacity="0.45"/>
+  <text x="600" y="650" text-anchor="middle" fill="#82766C" font-family="DM Sans, Noto Sans SC, sans-serif" font-size="28" font-weight="600">Smart Dine</text>
+  <text x="600" y="690" text-anchor="middle" fill="#82766C" font-family="DM Sans, Noto Sans SC, sans-serif" font-size="18">Photo coming soon</text>
+</svg>
